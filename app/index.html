@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bargain Beacon: 26 real Black Friday and Cyber Monday deals, checked 28 Nov 2026, with honest verdicts on whether each one is really a deal.">
+<title>Bargain Beacon — Black Friday deal finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday · 27 Nov — Cyber Monday · 30 Nov 2026</p>
+    <h1><span class="beacon">◉</span> Bargain Beacon</h1>
+    <p class="tagline">Real deals, checked by hand, with an honest verdict on each one — no inflated "was" prices, no filler.</p>
+    <div id="stats"></div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="controls" aria-label="Find a deal">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Try “airpods”, “TV”, “Dyson”…">
+    </label>
+    <div id="chips" class="chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store <select id="store"></select></label>
+      <label>Discount <select id="mindisc"></select></label>
+      <label>Sort <select id="sort"></select></label>
+      <button id="clear" type="button">Clear filters</button>
+    </div>
+    <p id="count" class="count" aria-live="polite"></p>
+  </section>
+  <div id="view"></div>
+  <section id="results" class="grid" aria-label="Deals"></section>
+  <footer>
+    <p id="checked-note"></p>
+    <p>Every deal names its store, its sale price, its usual price and the source the price was read from. Prices move fast on Black Friday — always confirm at the store before you buy. Bargain Beacon is an independent guide, not affiliated with Amazon, Walmart, Best Buy or Target.</p>
+  </footer>
+</main>
+</body>
+</html>

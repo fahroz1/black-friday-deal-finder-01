@@ -1,0 +1,5 @@
+[
+  { "file": "1-board.png", "path": "#/", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "2-audio-filter.png", "path": "/?cat=Audio", "viewport": { "width": 1280, "height": 720 } },
+  { "file": "3-deal-phone.png", "path": "#/deal/airpods-pro-3-amazon", "viewport": { "width": 390, "height": 844 } }
+]
